@@ -11,3 +11,5 @@ cd node-v4.0.0-linux-armv7l
 Copy to /usr/local
 
 sudo cp -R * /usr/local/
+
+* conection wire http://www.rototron.info/wp-content/uploads/DHT22_03.jpg
